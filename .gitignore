@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.Xil/
+xsim.dir/
+vivado_project/
+*.jou
+*.log
+*.pb
+*.wdb
+*.vcd
+*.str
+tb_auto.v
